@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Enviar Mensaje al Comando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">NEXUS<span>GAMING</span></div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="noticias.html">Noticias</a></li>
+                    <li class="dropdown">
+                        <a href="#">Tienda ▼</a>
+                        <ul class="submenu">
+                            <li><a href="ps5.html">PlayStation 5</a></li>
+                            <li><a href="xbox.html">Xbox Series X</a></li>
+                            <li><a href="pc.html">PC Master Race</a></li>
+                            <li><a href="nintendo.html">Nintendo Switch</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-box">
+            <div class="contact-header">
+                <h2>INICIAR <span>COMUNICACIÓN</span></h2>
+                <p>Estableciendo conexión segura con el servidor...</p>
+            </div>
+
+            <form class="contact-form">
+                <div class="input-group">
+                    <label>ID DE USUARIO (Nombre)</label>
+                    <input type="text" placeholder="Ingresa tu nombre..." required>
+                </div>
+
+                <div class="input-group">
+                    <label>COORDINADAS (Email)</label>
+                    <input type="email" placeholder="usuario@nexus.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label>ASUNTO DE LA MISIÓN</label>
+                    <select>
+                        <option>Soporte Técnico</option>
+                        <option>Consulta de Ventas</option>
+                        <option>Reportar Bug</option>
+                        <option>Otros</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>TRANSMISIÓN (Mensaje)</label>
+                    <textarea rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-send">ENVIAR TRANSMISIÓN</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <div class="info-card">
+                <h4>UBICACIÓN</h4>
+                <p>Sector 7-G, Ciudad Central</p>
+            </div>
+            <div class="info-card">
+                <h4>ESTADO DEL SERVIDOR</h4>
+                <p class="online">ONLINE</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
